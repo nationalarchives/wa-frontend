@@ -1,5 +1,5 @@
 ARG IMAGE=ghcr.io/nationalarchives/tna-python
-ARG IMAGE_TAG=1
+ARG IMAGE_TAG=1.28
 
 FROM "$IMAGE":"$IMAGE_TAG"
 
